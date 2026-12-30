@@ -1,0 +1,94 @@
+* {
+    border: none;
+    border-radius: 0;
+    min-height: 0;
+    font-family: "iosevka nerd font propo";
+    font-weight: 500;
+    font-size: 15px;
+    padding: 0;
+}
+
+window#waybar {
+    background-color: #282828
+}
+
+tooltip {
+    background-color: #1d2021;
+}
+
+#idle_inhibitor,
+#clock,
+#tray,
+#cpu,
+#memory,
+#battery,
+#network,
+#backlight,
+#pulseaudio,
+#power-profiles-daemon,
+#bluetooth {
+    margin: 6px 6px 6px 0px;
+    padding: 2px 8px;
+}
+
+#workspaces {
+    margin: 0px;
+}
+
+#workspaces button {
+    padding: 0px 4px;
+}
+
+#workspaces button.focused {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #a9b665;
+    border-top: 2px solid #a9b665;
+}
+
+#workspaces button.active {
+    background-color: rgba(0, 0, 0, 0.3);
+    color: #d4be98;
+    border-top: 2px solid #d4be98;
+}
+
+#workspaces button.urgent {
+    background-color: #eb4d4b;
+}
+
+#clock {
+    color: #d4be98;
+}
+
+#tray {
+}
+
+#idle_inhibitor,
+#cpu,
+#battery,
+#memory,
+#network,
+#backlight,
+#pulseaudio,
+#power-profiles-daemon,
+#bluetooth {
+    color: #d4be98;
+}
+
+#cpu.critical,
+#memory.critical {
+    color: #ddc7a1;
+}
+
+#battery.charging {
+    color: #a9b665;
+}
+
+#battery.plugged {
+    color: #d79921;
+}
+
+#battery.warning,
+#battery.critical,
+#battery.urgent {
+    color: #c14a4a;
+}
